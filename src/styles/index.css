@@ -9,3 +9,20 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.light{
+width:80px;
+height:80px;
+border-radius:50%;
+opacity:0.3;
+margin:10px auto;
+cursor:pointer;
+}
+
+.red{background:red;}
+.yellow{background:orange;}
+.green{background:green;}
+
+.selected{
+opacity:1;
+box-shadow:0 0 20px white;
+}
